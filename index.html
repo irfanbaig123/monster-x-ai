@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MONSTER X AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#030805;color:white;font-family:Arial;text-align:center;padding:18px}
+h1{color:#39ff75;font-size:35px;text-shadow:0 0 15px #39ff75}
+.monster{font-size:100px;margin:20px}
+.panel{background:#0b1710;border:2px solid #20d957;border-radius:18px;padding:18px;margin:15px auto;max-width:600px;box-shadow:0 0 18px #16e64a55}
+select{background:#07130b;color:white;padding:14px;border:1px solid #39ff75;border-radius:9px;margin:7px;width:90%}
+button{background:#39ff75;color:black;font-weight:bold;padding:17px;border:0;border-radius:12px;font-size:19px;width:90%;margin:15px 0}
+.chart{height:150px;display:flex;align-items:center;justify-content:space-around}
+.bar{width:12px;background:#39ff75;border-radius:3px}
+.result{color:#39ff75;font-size:17px;padding:15px}
+small{color:#9bb5a1}
+</style>
+</head>
+<body>
+<h1>👑 MONSTER X AI 👑</h1>
+<h2>AI TRADING SIGNAL BOT</h2>
+<div class="monster">👹</div>
+<div class="panel">
+<h3>MARKET SELECTION</h3>
+<select id="pair">
+<option>EUR/USD</option>
+<option>GBP/USD</option>
+<option>USD/JPY</option>
+<option>BTC/USD</option>
+</select>
+<select id="time">
+<option>30 Seconds</option>
+<option>1 Minute</option>
+<option>5 Minutes</option>
+<option>15 Minutes</option>
+<option>30 Minutes</option>
+</select>
+</div>
+<div class="panel">
+<h3>MARKET CHART (DEMO)</h3>
+<div class="chart">
+<div class="bar" style="height:45px"></div>
+<div class="bar" style="height:80px"></div>
+<div class="bar" style="height:55px"></div>
+<div class="bar" style="height:110px"></div>
+<div class="bar" style="height:70px"></div>
+<div class="bar" style="height:130px"></div>
+<div class="bar" style="height:95px"></div>
+<div class="bar" style="height:120px"></div>
+</div>
+<small>Illustrative chart — not live prices</small>
+</div>
+<div class="panel">
+<h2>👹 MONSTER AI ENGINE</h2>
+<button onclick="analyze()">⚡ AI ANALYSIS</button>
+<div class="result" id="result">READY FOR ANALYSIS</div>
+</div>
+<small>MONSTER X AI | BUILD 01<br>Live data connection required. No guaranteed signals.</small>
+<script>
+function analyze(){
+document.getElementById("result").innerHTML=
+"⚠️ LIVE DATA NOT CONNECTED<br>Real market data is required before generating a signal.";
+}
+</script>
+</body>
+</html>
