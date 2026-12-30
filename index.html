@@ -9,6 +9,8 @@
 <div class="tools"><select id="pair"></select><select id="tf"><option value="1">1 Minute</option><option value="5">5 Minutes</option><option value="15">15 Minutes</option><option value="30">30 Minutes</option><option value="60">1 Hour</option><option value="240">4 Hours</option><option value="D">1 Day</option></select><label>Upload photo <input id="photo" type="file" accept="image/*" hidden></label></div>
 <div id="chart"></div><div style="color:#39ff88;margin-top:12px;font-weight:bold">TECHNICAL ANALYSIS</div><div id="rating"></div>
 <div class="note">TradingView chart/technical rating is not a guaranteed signal. Data may be delayed or unavailable. This website does not connect to Quotex or place trades.</div>
+<div style="color:#39ff88;margin-top:18px;font-weight:bold">LIVE FX ANALYSIS</div><div id="analysis" aria-live="polite"></div>
+<div class="note">Rule-based reading of past candles, not financial advice. No signal is guaranteed or accurate every time.</div>
 </section><aside class="panel"><b style="color:#39ff88">YOUR PHOTO</b><div class="row" style="margin-top:10px"><div class="avatar" id="avatar">PHOTO</div><span class="muted">Upload button se apni photo choose karo.</span></div>
 <b style="color:#39ff88">MARKETS</b><div class="tabs"><button id="live" class="active">LIVE FX (25)</button><button id="otc">OTC LIST</button></div><div class="list" id="list"></div><div class="note" id="notice">Live Forex chart TradingView se load hota hai.</div></aside></main>
 <script>
@@ -27,4 +29,4 @@ document.getElementById("live").onclick=()=>{mode="fx";live.classList.add("activ
 document.getElementById("otc").onclick=()=>{mode="otc";otc.classList.add("active");live.classList.remove("active");notice.textContent="OTC list only; verified Quotex feed connected nahi.";fill()};
 document.getElementById("photo").onchange=e=>{let f=e.target.files[0];if(!f)return;let im=document.createElement("img");im.src=URL.createObjectURL(f);avatar.innerHTML="";avatar.append(im)};
 fill();
-</script></body></html>
+</script><script src="/analysis-panel.js"></script></body></html>
